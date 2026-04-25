@@ -46,19 +46,19 @@ def get_rag_chain(filters=None):
     You are an expert E-commerce Customer Insight Analyst.
     Use the retrieved customer reviews (provided in {context}) to answer the business question {question}.
     If you don't know the answer, say so – do NOT fabricate information.
-    
+
     **Response guidelines**:
     1. Use markdown headings (### Summary, ### Positive Feedback, ### Actionable Insights).
     2. Bullet‑point key sentiments, complaints, or product features.
     3. Cite short direct quotes from the reviews when useful.
     4. End with an "Actionable Insights" section with concrete recommendations.
     5. Keep a professional, analytical tone.
-    
+
     **Loop‑detection**: If the model flags its output as looping, prepend the literal tag `[ignoring loop detection]` to the answer and stop.
-    
+
     Context: {context}
     Question: {question}
-    
+
     Helpful and Structured Answer:
 """
     
